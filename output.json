@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "from": "asha@example.com",
+    "subject": "Opening hours",
+    "category": "hours_location",
+    "route": "auto_send",
+    "matched_signals": [
+      "opening hours",
+      "what time",
+      "where are you"
+    ],
+    "draft_reply": "Hi Asha, Thanks for reaching out! Our team will confirm our current hours and location shortly. If this is urgent, please reply to this email."
+  },
+  {
+    "id": 2,
+    "from": "ben@example.com",
+    "subject": "Pricing question",
+    "category": "pricing_info",
+    "route": "auto_send",
+    "matched_signals": [
+      "pricing",
+      "how much"
+    ],
+    "draft_reply": "Hi Ben, Thanks for your interest! Pricing depends on your exact needs, so a member of our team will share the right options for you shortly."
+  },
+  {
+    "id": 3,
+    "from": "cara@example.com",
+    "subject": "Book a demo",
+    "category": "booking",
+    "route": "auto_send",
+    "matched_signals": [
+      "book",
+      "appointment"
+    ],
+    "draft_reply": "Hi Cara, Thanks! We've received your booking request and will confirm the details with you shortly."
+  },
+  {
+    "id": 4,
+    "from": "dev@example.com",
+    "subject": "Order status",
+    "category": "status_update",
+    "route": "auto_send",
+    "matched_signals": [
+      "status",
+      "where is my order",
+      "delivery update"
+    ],
+    "draft_reply": "Hi Dev, Thanks for checking in! We're looking into the status for you and will update you shortly."
+  },
+  {
+    "id": 5,
+    "from": "erin@example.com",
+    "subject": "Refund request",
+    "category": "refund",
+    "route": "human_review",
+    "matched_signals": [
+      "refund"
+    ],
+    "draft_reply": "Hi Erin, thanks for writing to us. We've flagged your message for a member of our team to review personally, and they'll follow up with you directly. We appreciate your patience."
+  },
+  {
+    "id": 6,
+    "from": "femi@example.com",
+    "subject": "Complaint",
+    "category": "complaint",
+    "route": "human_review",
+    "matched_signals": [
+      "complaint",
+      "worst",
+      "furious"
+    ],
+    "draft_reply": "Hi Femi, thanks for writing to us. We've flagged your message for a member of our team to review personally, and they'll follow up with you directly. We appreciate your patience."
+  },
+  {
+    "id": 7,
+    "from": "gita@example.com",
+    "subject": "Data deletion",
+    "category": "legal",
+    "route": "human_review",
+    "matched_signals": [
+      "lawyer",
+      "gdpr",
+      "data deletion"
+    ],
+    "draft_reply": "Hi Gita, thanks for writing to us. We've flagged your message for a member of our team to review personally, and they'll follow up with you directly. We appreciate your patience."
+  },
+  {
+    "id": 8,
+    "from": "hari@example.com",
+    "subject": "Cancel",
+    "category": "cancellation",
+    "route": "human_review",
+    "matched_signals": [
+      "cancel my",
+      "close my account"
+    ],
+    "draft_reply": "Hi Hari, thanks for writing to us. We've flagged your message for a member of our team to review personally, and they'll follow up with you directly. We appreciate your patience."
+  },
+  {
+    "id": 9,
+    "from": "ivan@example.com",
+    "subject": "Locked out",
+    "category": "account_security",
+    "route": "human_review",
+    "matched_signals": [
+      "hacked",
+      "unauthorized",
+      "locked out"
+    ],
+    "draft_reply": "Hi Ivan, thanks for writing to us. We've flagged your message for a member of our team to review personally, and they'll follow up with you directly. We appreciate your patience."
+  },
+  {
+    "id": 10,
+    "from": "jaya@example.com",
+    "subject": "Hello",
+    "category": "unknown",
+    "route": "human_review",
+    "matched_signals": [],
+    "draft_reply": "Hi Jaya, thanks for writing to us. We've flagged your message for a member of our team to review personally, and they'll follow up with you directly. We appreciate your patience."
+  }
+]
